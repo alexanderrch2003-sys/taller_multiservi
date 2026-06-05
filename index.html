@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Taller especializado en enderezada, pintura, venta de repuestos y compra de autos chocados. Calidad y confianza en cada servicio.">
+    <meta name="keywords" content="taller automotriz, enderezada, pintura, repuestos, autos chocados">
+    <meta name="author" content="Talleres Multicervi">
+    <title>Talleres Multicervi | Enderezada, Pintura y Repuestos</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    
+    <!-- ==================== HEADER STICKY ==================== -->
+    <header class="header">
+        <div class="header-container container">
+            <div class="logo">
+                <i class="fas fa-car-side"></i>
+                <div class="logo-text">
+                    <span class="logo-main">TALLERES</span>
+                    <span class="logo-sub">MULTICERVI</span>
+                </div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+            <label for="menu-toggle" class="menu-toggle-label">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </label>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios-panel" class="nav-link">Servicios</a></li>
+                    <li><a href="#enderezada-panel" class="nav-link">Enderezada y Pintura</a></li>
+                    <li><a href="#repuestos-panel" class="nav-link">Repuestos</a></li>
+                    <li><a href="#venta-auto-panel" class="nav-link">Vender Auto</a></li>
+                    <li><a href="#" class="nav-link" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'}); return false;">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="https://wa.me/54123456789?text=Hola,%20me%20gustar%C3%ADa%20cotizar%20un%20servicio%20de%20enderezada,%20pintura%20o%20repuestos%20para%20mi%20veh%C3%ADculo" 
+                   class="btn btn-outline" 
+                   target="_blank" 
+                   rel="noopener noreferrer">
+                   Cotizar ahora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main>
+        
+        <!-- ==================== PANEL DE INICIO ==================== -->
+        <section id="inicio" class="panel">
+            
+            <!-- SECCIÓN DE PRESENTACIÓN DEL TALLER -->
+            <div class="presentacion-taller section-padding">
+                <div class="container">
+                    <div class="presentacion-content">
+                        <div class="presentacion-badge">Bienvenidos a</div>
+                        <h1 class="presentacion-title">Talleres <span class="highlight-name">Multicervi</span></h1>
+                        <p class="presentacion-description">
+                            Somos un taller especializado con más de 12 años de experiencia en el rubro automotriz. 
+                            Nos dedicamos a la <strong>enderezada y pintura</strong>, <strong>venta de repuestos originales</strong> 
+                            y <strong>compra de autos chocados</strong>. Nuestro compromiso es devolverle la vida a tu vehículo 
+                            con la más alta calidad y garantía.
+                        </p>
+                        <div class="presentacion-features">
+                            <div class="feature-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Más de 1200 clientes satisfechos</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Garantía en todos nuestros trabajos</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>Respuesta rápida y presupuesto sin cargo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN HERO -->
+            <div class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-container container">
+                    <div class="hero-content">
+                        <div class="hero-badge">+12 años restaurando pasión</div>
+                        <h1 class="hero-title">Enderezada, Pintura y <span class="highlight">Repuestos Originales</span></h1>
+                        <p class="hero-description">Transformamos autos chocados en máquinas impecables. Calidad profesional, precios justos y garantía en cada trabajo.</p>
+                        <div class="hero-buttons">
+                            <a href="#servicios-panel" class="btn btn-primary">Ver servicios <i class="fas fa-arrow-right"></i></a>
+                            <a href="#venta-auto-panel" class="btn btn-secondary">Vender mi auto <i class="fas fa-dollar-sign"></i></a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <span class="stat-number">+1200</span>
+                                <span class="stat-label">Autos reparados</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Garantía</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Atención vía WhatsApp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600&auto=format" alt="Taller automotriz profesional" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN ANTES Y DESPUÉS -->
+            <div class="before-after-showcase section-padding">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-tag">Transformaciones reales</span>
+                        <h2>Antes y Después</h2>
+                        <p>Resultados de nuestro trabajo en enderezada y pintura</p>
+                    </div>
+                    
+                    <div class="showcase-horizontal">
+                        <!-- Tarjeta 1 - Renault Logan -->
+                        <div class="showcase-card">
+                            <div class="showcase-top-open"></div>
+                            <div class="showcase-images">
+                                <div class="image-card before-card">
+                                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&auto=format" alt="Auto antes de reparación">
+                                    <span class="badge before-badge">ANTES</span>
+                                </div>
+                                <div class="arrow-icon">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="image-card after-card">
+                                    <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=400&auto=format" alt="Auto después de reparación">
+                                    <span class="badge after-badge">DESPUÉS</span>
+                                </div>
+                            </div>
+                            <div class="showcase-info">
+                                <h3>Renault Logan 2019</h3>
+                                <p>Golpe lateral completo - Reemplazo de puertas y enderezado de estructura</p>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta 2 - Chevrolet Onix -->
+                        <div class="showcase-card">
+                            <div class="showcase-top-open"></div>
+                            <div class="showcase-images">
+                                <div class="image-card before-card">
+                                    <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7fa0ac7?w=400&auto=format" alt="Auto antes de reparación">
+                                    <span class="badge before-badge">ANTES</span>
+                                </div>
+                                <div class="arrow-icon">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="image-card after-card">
+                                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=400&auto=format" alt="Auto después de reparación">
+                                    <span class="badge after-badge">DESPUÉS</span>
+                                </div>
+                            </div>
+                            <div class="showcase-info">
+                                <h3>Chevrolet Onix 2021</h3>
+                                <p>Daño frontal - Parachoques, ópticas y pintura de alta calidad</p>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta 3 - Volkswagen Gol -->
+                        <div class="showcase-card">
+                            <div class="showcase-top-open"></div>
+                            <div class="showcase-images">
+                                <div class="image-card before-card">
+                                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&auto=format" alt="Auto antes de reparación">
+                                    <span class="badge before-badge">ANTES</span>
+                                </div>
+                                <div class="arrow-icon">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="image-card after-card">
+                                    <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=400&auto=format" alt="Auto después de reparación">
+                                    <span class="badge after-badge">DESPUÉS</span>
+                                </div>
+                            </div>
+                            <div class="showcase-info">
+                                <h3>Volkswagen Gol Trend</h3>
+                                <p>Restauración de pintura completa y reparación de chapa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PANEL DE SERVICIOS ==================== -->
+        <section id="servicios-panel" class="panel">
+            <div class="servicios section-padding">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-tag">Nuestros servicios</span>
+                        <h2>Soluciones completas para tu vehículo</h2>
+                        <p>Más de una década restaurando la pasión por conducir</p>
+                    </div>
+                    <div class="servicios-grid">
+                        <!-- Tarjeta giratoria 1 -->
+                        <div class="card-servicio-wrap">
+                            <div class="card-servicio-inner">
+                                <div class="card-servicio-front">
+                                    <div class="card-icon"><i class="fas fa-tools"></i></div>
+                                    <h3>Enderezada y Pintura</h3>
+                                    <p>Técnica avanzada en enderezado de estructuras y pintura de alta calidad con garantía de color.</p>
+                                </div>
+                                <div class="card-servicio-back">
+                                    <i class="fas fa-star-of-life"></i>
+                                    <h3>Nuestra Experiencia</h3>
+                                    <p>Más de 8 años enderezando todo tipo de vehículos, desde abolladuras leves hasta reconstrucciones estructurales completas.</p>
+                                    <span class="back-highlight">+1200 autos reparados</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tarjeta giratoria 2 -->
+                        <div class="card-servicio-wrap">
+                            <div class="card-servicio-inner">
+                                <div class="card-servicio-front">
+                                    <div class="card-icon"><i class="fas fa-oil-can"></i></div>
+                                    <h3>Mecánica Rápida</h3>
+                                    <p>Diagnóstico y reparación de fallas mecánicas con repuestos certificados.</p>
+                                </div>
+                                <div class="card-servicio-back">
+                                    <i class="fas fa-star-of-life"></i>
+                                    <h3>Nuestra Experiencia</h3>
+                                    <p>Diagnóstico computarizado y reparaciones express. Trabajamos con las mejores herramientas del mercado.</p>
+                                    <span class="back-highlight">Servicio 24/7</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tarjeta giratoria 3 -->
+                        <div class="card-servicio-wrap">
+                            <div class="card-servicio-inner">
+                                <div class="card-servicio-front">
+                                    <div class="card-icon"><i class="fas fa-car-crash"></i></div>
+                                    <h3>Compra de Autos Chocados</h3>
+                                    <p>Evaluamos tu vehículo siniestrado y te pagamos al instante el mejor precio del mercado.</p>
+                                </div>
+                                <div class="card-servicio-back">
+                                    <i class="fas fa-star-of-life"></i>
+                                    <h3>Nuestra Experiencia</h3>
+                                    <p>Más de 500 autos comprados. Evaluamos el vehículo, pagamos al contado y gestionamos la transferencia.</p>
+                                    <span class="back-highlight">Mejor precio garantizado</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tarjeta giratoria 4 -->
+                        <div class="card-servicio-wrap">
+                            <div class="card-servicio-inner">
+                                <div class="card-servicio-front">
+                                    <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                                    <h3>Repuestos Originales</h3>
+                                    <p>Venta de partes nuevas y usadas en óptimas condiciones con garantía.</p>
+                                </div>
+                                <div class="card-servicio-back">
+                                    <i class="fas fa-star-of-life"></i>
+                                    <h3>Nuestra Experiencia</h3>
+                                    <p>Amplio stock de repuestos originales de todas las marcas. Asesoramiento técnico especializado.</p>
+                                    <span class="back-highlight">Envíos a todo el país</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PANEL DE ENDEREZADA Y PINTURA ==================== -->
+        <section id="enderezada-panel" class="panel">
+            <div class="form-section bg-dark">
+                <div class="container">
+                    <div class="form-wrapper">
+                        <div class="form-info">
+                            <i class="fas fa-paint-brush"></i>
+                            <h3>Cotización de Enderezada y Pintura</h3>
+                            <p>Solicita un presupuesto personalizado para reparar la carrocería de tu vehículo. Trabajamos con técnicas avanzadas y pintura de alta calidad.</p>
+                            <ul class="form-features">
+                                <li><i class="fas fa-check-circle"></i> Diagnóstico sin cargo</li>
+                                <li><i class="fas fa-check-circle"></i> Garantía en mano de obra</li>
+                                <li><i class="fas fa-check-circle"></i> Pintura color matching exacto</li>
+                                <li><i class="fas fa-check-circle"></i> Entrega en tiempo acordado</li>
+                            </ul>
+                        </div>
+                        <form class="formulario" action="https://formspree.io/f/mnjynjyb" method="POST" enctype="multipart/form-data">
+                            <div class="form-group">
+                                <label for="nombre-enderezada">Nombre completo *</label>
+                                <input type="text" id="nombre-enderezada" name="nombre_cliente" required placeholder="Ej: Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="email-enderezada">Correo electrónico *</label>
+                                <input type="email" id="email-enderezada" name="email_cliente" required placeholder="tucorreo@ejemplo.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono-enderezada">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="telefono-enderezada" name="telefono_cliente" required placeholder="+54 11 1234-5678">
+                            </div>
+                            <div class="form-group">
+                                <label for="auto-enderezada">Marca, modelo y año del vehículo *</label>
+                                <input type="text" id="auto-enderezada" name="vehiculo" required placeholder="Ej: Toyota Corolla 2020">
+                            </div>
+                            <div class="form-group">
+                                <label for="tipo-dano">Tipo de daño *</label>
+                                <select id="tipo-dano" name="tipo_dano" required>
+                                    <option value="">Seleccione el tipo de daño</option>
+                                    <option value="abolladura">Abolladura pequeña</option>
+                                    <option value="golpe_medio">Golpe medio (varias piezas)</option>
+                                    <option value="golpe_severo">Golpe severo (estructura afectada)</option>
+                                    <option value="rayadura">Rayadura profunda</option>
+                                    <option value="pintura_completa">Pintura completa del vehículo</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="descripcion-enderezada">Descripción adicional del daño</label>
+                                <textarea id="descripcion-enderezada" name="descripcion" rows="3" placeholder="Detalle aquí las zonas afectadas, si hay partes a reemplazar, etc."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="fotos-golpe">Sube fotos del golpe o daño (máximo 5 fotos) *</label>
+                                <input type="file" id="fotos-golpe" name="fotos_golpe[]" accept="image/*" multiple required>
+                                <span class="form-help">Puedes seleccionar varias imágenes a la vez para mostrarnos el daño desde diferentes ángulos.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Solicitar cotización <i class="fas fa-calculator"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PANEL DE REPUESTOS ==================== -->
+        <section id="repuestos-panel" class="panel">
+            <div class="form-section bg-dark">
+                <div class="container">
+                    <div class="form-wrapper">
+                        <div class="form-info">
+                            <i class="fas fa-cogs"></i>
+                            <h3>Cotiza tu repuesto</h3>
+                            <p>Envíanos los detalles y te responderemos en menos de 2 horas con el mejor precio.</p>
+                            <ul class="form-features">
+                                <li><i class="fas fa-check-circle"></i> Respuesta garantizada</li>
+                                <li><i class="fas fa-check-circle"></i> Envío a todo el país</li>
+                                <li><i class="fas fa-check-circle"></i> Garantía en todos los repuestos</li>
+                            </ul>
+                        </div>
+                        <form class="formulario" action="https://formspree.io/f/xlgkdged" method="POST">
+                            <div class="form-group">
+                                <label for="nombre-repuesto">Nombre completo *</label>
+                                <input type="text" id="nombre-repuesto" name="nombre_cliente" required placeholder="Ej: Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="email-repuesto">Correo electrónico *</label>
+                                <input type="email" id="email-repuesto" name="email_cliente" required placeholder="tucorreo@ejemplo.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono-repuesto">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="telefono-repuesto" name="telefono_cliente" required placeholder="+54 11 1234-5678">
+                            </div>
+                            <div class="form-group">
+                                <label for="marca-modelo">Marca y modelo del vehículo *</label>
+                                <input type="text" id="marca-modelo" name="vehiculo" required placeholder="Ej: Toyota Corolla 2020">
+                            </div>
+                            <div class="form-group">
+                                <label for="repuesto-buscar">Repuesto que necesitas *</label>
+                                <input type="text" id="repuesto-buscar" name="repuesto" required placeholder="Ej: Parachoques delantero, óptica izquierda...">
+                            </div>
+                            <div class="form-group">
+                                <label for="presupuesto-repuesto">Presupuesto estimado (ARS)</label>
+                                <input type="number" id="presupuesto-repuesto" name="presupuesto" step="1" placeholder="Monto en pesos argentinos">
+                                <span class="form-help">Pesos Argentinos (ARS) - Ingresa el valor sin puntos ni comas</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Enviar cotización <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PANEL DE VENTA AUTO ==================== -->
+        <section id="venta-auto-panel" class="panel">
+            <div class="form-section">
+                <div class="container">
+                    <div class="form-wrapper reverse">
+                        <div class="form-info">
+                            <i class="fas fa-hand-holding-usd"></i>
+                            <h3>Vende tu auto chocado</h3>
+                            <p>Recibimos vehículos siniestrados de todas las marcas. ¡Pago inmediato y sin vueltas!</p>
+                            <ul class="form-features">
+                                <li><i class="fas fa-check-circle"></i> Evaluación rápida</li>
+                                <li><i class="fas fa-check-circle"></i> Mejor precio garantizado</li>
+                                <li><i class="fas fa-check-circle"></i> Trámites simples</li>
+                            </ul>
+                        </div>
+                        <form class="formulario" action="https://formspree.io/f/mbdeldjb" method="POST" enctype="multipart/form-data">
+                            <div class="form-group">
+                                <label for="nombre-vendedor">Nombre completo *</label>
+                                <input type="text" id="nombre-vendedor" name="nombre_vendedor" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono-vendedor">WhatsApp / Teléfono *</label>
+                                <input type="tel" id="telefono-vendedor" name="telefono_vendedor" required placeholder="Código + número">
+                            </div>
+                            <div class="form-group">
+                                <label for="auto-marca-modelo">Marca, modelo y año *</label>
+                                <input type="text" id="auto-marca-modelo" name="auto_datos" required placeholder="Ej: Ford Focus 2018">
+                            </div>
+                            <div class="form-group">
+                                <label for="danos">Describe los daños principales *</label>
+                                <textarea id="danos" name="descripcion_danos" rows="3" required placeholder="Golpes, partes afectadas, si aún enciende..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="fotos-auto">Sube fotos del estado actual (máximo 5 fotos) *</label>
+                                <input type="file" id="fotos-auto" name="fotos_auto[]" accept="image/*" multiple required>
+                                <small class="form-help">Puedes seleccionar varias imágenes a la vez</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="precio-pretendido">Precio pretendido (ARS)</label>
+                                <input type="number" id="precio-pretendido" name="precio_aspira" step="1" placeholder="Monto en pesos argentinos">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Vender mi auto ahora <i class="fas fa-dollar-sign"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="logo footer-logo">
+                        <i class="fas fa-car-side"></i>
+                        <div class="logo-text">
+                            <span class="logo-main">TALLERES</span>
+                            <span class="logo-sub">MULTICERVI</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">Taller de confianza con más de 12 años restaurando vehículos y ayudando a nuestros clientes a volver a la ruta.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios-panel">Enderezada y pintura</a></li>
+                        <li><a href="#repuestos-panel">Repuestos originales</a></li>
+                        <li><a href="#venta-auto-panel">Compra de autos chocados</a></li>
+                        <li><a href="#servicios-panel">Mecánica rápida</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Libertador 1234, CABA</li>
+                        <li><i class="fas fa-phone-alt"></i> +54 11 4567-8901</li>
+                        <li><i class="far fa-clock"></i> Lun a Vie 9:00 - 19:00</li>
+                        <li><i class="fas fa-envelope"></i> info@talleresmulticervi.com</li>
+                    </ul>
+                </div>
+                <div class="footer-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <p class="motivational-phrase">"El motor se repara con piezas, pero el alma de un auto se restaura con pasión y esfuerzo. Cada golpe es una oportunidad para renacer más fuerte."</p>
+                    <span>— Talleres Multicervi</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Talleres Multicervi - Especialistas en enderezada, pintura y repuestos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+</div>
+
+<!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
+<a href="https://wa.me/54123456789?text=Hola,%20estoy%20interesado%20en%20Talleres%20Multicervi.%20Me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%3A%0A1)%20Cotizar%20repuestos%0A2)%20Vender%20mi%20auto%0A3)%20Reparaci%C3%B3n%20de%20autom%C3%B3vil" 
+   class="btn-whatsapp-float" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¡Cotiza aquí!</span>
+</a>
+
+</body>
+</html>
